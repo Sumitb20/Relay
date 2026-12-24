@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Relay • Play Lab</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="bar">
+<div class="brand"><svg width="38" height="35" viewBox="0 0 38 35" aria-hidden="true"><path fill="currentColor" d="M1 29 13 5h7L8 29zm10 0L23 5h7L18 29zm10 0 9-18 4 7-6 11z"/></svg>Relay</div>
+<nav id="tabs"></nav>
+<button id="invite" class="dark"></button></div></header>
+<main>
+<section class="heading"><div><h1 id="title">Digital Domino</h1><p id="summary">Send a ball from one screen to the next.</p></div><div class="connection" id="connection">Connecting…</div></section>
+<div class="layout">
+<div id="stage">
+<canvas id="scene" width="1080" height="720" aria-label="Interactive scene"></canvas>
+<div class="overlay"><span id="badge"></span><button id="expand" aria-label="Toggle fullscreen"></button></div>
+<div id="player"></div>
+</div>
+<aside id="controls"></aside>
+</div>
+<footer><span id="tip"></span><button class="link" id="help">How to play</button></footer>
+</main>
+<dialog id="popup"><button class="close" aria-label="Close">×</button><section id="content"></section></dialog>
+<div id="toast" role="status"></div>
+<script src="engine.js"></script><script src="art.js"></script><script src="app.js"></script>
+</body></html>
